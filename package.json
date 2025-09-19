@@ -4,17 +4,17 @@
     "private": true,
     "type": "module",
     "keywords": [
-    "onlyoffice",
-     "vue3",
-    "element-plus",
-    "wasm",
-    "wasm-pack",
-    "typescript",
-    "pinia",
-    "vite",
-    "esm"
-  ],
-  "homepage": "https://sweetwisdom.github.io/onlyoffice-web-local/",
+        "onlyoffice",
+        "vue3",
+        "element-plus",
+        "wasm",
+        "wasm-pack",
+        "typescript",
+        "pinia",
+        "vite",
+        "esm"
+    ],
+    "homepage": "https://sweetwisdom.github.io/onlyoffice-web-local/",
     "scripts": {
         "dev": "vite",
         "build": "vite build",
@@ -26,6 +26,7 @@
     },
     "dependencies": {
         "@element-plus/icons-vue": "^2.3.1",
+        "dayjs": "^1.11.18",
         "element-plus": "^2.9.11",
         "pinia": "^3.0.1",
         "vue": "^3.5.13",
@@ -55,4 +56,3 @@
         "pnpm": ">=9"
     }
 }
-
